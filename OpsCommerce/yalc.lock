@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "packages": {
+    "OpsCloudConnector": {
+      "signature": "524e1267cbfd8718ad9b6b1ad81f8199",
+      "file": true
+    }
+  }
+}
